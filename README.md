@@ -556,7 +556,7 @@ erDiagram
 ## Dependencies
 
 - [`Pure.RelationalSchema.Abstractions` 1.2.0](https://github.com/kudima03/Pure.RelationalSchema.Abstractions/tree/1.2.0) — the interfaces every sample implements (`ISchema`, `ITable`, `IColumn`, `IColumnType`, `IIndex`, `IForeignKey`)
-- [`Pure.Primitives` 3.6.5](https://github.com/kudima03/Pure.Primitives/tree/3.6.5) — `String`, `True` and `False` used for sample names and index uniqueness
+- [`Pure.Primitives` 4.0.0](https://github.com/kudima03/Pure.Primitives/tree/4.0.0) — `String`, `True` and `False` used for sample names and index uniqueness
 
 No implementation package (`Pure.RelationalSchema` and friends) is referenced, so the samples can be consumed by any repository in the ecosystem — including the implementations themselves — without a dependency cycle.
 

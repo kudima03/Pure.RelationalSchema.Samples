@@ -10,6 +10,10 @@ existing one is a breaking change and is released as such.
 
 ## [Unreleased]
 
+### Changed
+
+- Updated the `Pure.Primitives` dependency from 3.8.0 to 4.0.0.
+
 ## [0.1.0-preview.1.2.0] - 2026-11-11
 
 ### Added
