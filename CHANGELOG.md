@@ -21,7 +21,7 @@ existing one is a breaking change and is released as such.
   `OrdersToStatusesForeignKey`, `RefsRelationalSchema`,
   `RelationalSchemaWithForeignKeys` and `FullRelationalSchema`; tests that compare
   these hashes or the index count must be updated.
-- Updated the `Pure.Primitives` dependency from 3.8.0 to 4.0.0.
+- Updated the `Pure.Primitives` dependency from 3.8.0 to 4.1.0.
 
 ### Fixed
 
