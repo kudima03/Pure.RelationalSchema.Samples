@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 Because every sample is public API, renaming a sample or changing the contents of an
 existing one is a breaking change and is released as such.
 
-## [Unreleased]
+## [0.1.0-preview.2.0.0] - 2026-12-18
 
 ### Added
 
@@ -122,7 +122,8 @@ existing one is a breaking change and is released as such.
   CI-enforced line coverage and mutation score thresholds.
 - Multi-targeting for net7.0, net8.0, net9.0 and net10.0, AOT-compatible.
 
-[Unreleased]: https://github.com/kudima03/Pure.RelationalSchema.Samples/compare/0.1.0-preview.1.2.0...HEAD
+[Unreleased]: https://github.com/kudima03/Pure.RelationalSchema.Samples/compare/0.1.0-preview.2.0.0...HEAD
+[0.1.0-preview.2.0.0]: https://github.com/kudima03/Pure.RelationalSchema.Samples/compare/0.1.0-preview.1.2.0...0.1.0-preview.2.0.0
 [0.1.0-preview.1.2.0]: https://github.com/kudima03/Pure.RelationalSchema.Samples/compare/0.1.0-preview.1.1.0...0.1.0-preview.1.2.0
 [0.1.0-preview.1.1.0]: https://github.com/kudima03/Pure.RelationalSchema.Samples/compare/0.1.0-preview.1.0.0...0.1.0-preview.1.1.0
 [0.1.0-preview.1.0.0]: https://github.com/kudima03/Pure.RelationalSchema.Samples/compare/0.1.0-preview.0.1.0...0.1.0-preview.1.0.0
