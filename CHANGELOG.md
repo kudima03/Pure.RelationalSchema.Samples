@@ -10,6 +10,24 @@ existing one is a breaking change and is released as such.
 
 ## [Unreleased]
 
+### Added
+
+- `StatusesPrimaryIndex`, a unique index on `status_code`.
+
+### Changed
+
+- **Breaking:** `StatusesTable` now has one index, `StatusesPrimaryIndex`, instead of
+  none. This changes the structural hashes of `StatusesTable`,
+  `OrdersToStatusesForeignKey`, `RefsRelationalSchema`,
+  `RelationalSchemaWithForeignKeys` and `FullRelationalSchema`; tests that compare
+  these hashes or the index count must be updated.
+- Updated the `Pure.Primitives` dependency from 3.8.0 to 4.0.0.
+
+### Fixed
+
+- `OrdersToStatusesForeignKey` now references a column covered by a unique index, so
+  databases such as PostgreSQL no longer reject the foreign key.
+
 ## [0.1.0-preview.1.2.0] - 2026-11-11
 
 ### Added

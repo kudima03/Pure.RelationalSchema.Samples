@@ -62,8 +62,8 @@ For example, `orders.order_user_id` is a foreign-key column wherever
 `SingleColumnForeignKey` is in scope, but is drawn as a plain column in
 `schema_with_composite_foreign_key`, which does not include that foreign key. A `PK`
 marker means the column is covered by a unique `IIndex` sample on that table (see
-[Indexes](#indexes)); `logins` and `statuses` declare no indexes at all, so their natural
-keys (`login_id`, `status_code`) are drawn unmarked, matching the source exactly.
+[Indexes](#indexes)); `logins` declares no indexes at all, so its natural key
+(`login_id`) is drawn unmarked, matching the source exactly.
 
 Where a foreign key crosses into a table that is not itself a member of the schema (a
 foreign key is listed in the schema of its *referencing* relation — see
@@ -193,7 +193,7 @@ erDiagram
         uuid employee_user_id FK
     }
     statuses {
-        string status_code
+        string status_code PK
         string status_label
         bool status_is_final
     }
@@ -285,7 +285,7 @@ erDiagram
 ```mermaid
 erDiagram
     statuses {
-        string status_code
+        string status_code PK
         string status_label
         bool status_is_final
     }
@@ -383,7 +383,7 @@ erDiagram
         datetime login_at
     }
     statuses {
-        string status_code
+        string status_code PK
         string status_label
         bool status_is_final
     }
@@ -435,7 +435,7 @@ erDiagram
 | `OrderItemsTable` | `order_items` | 5 | 1 |
 | `EmployeesTable` | `employees` | 5 | 1 |
 | `LoginsTable` | `logins` | 3 | 0 |
-| `StatusesTable` | `statuses` | 3 | 0 |
+| `StatusesTable` | `statuses` | 3 | 1 |
 
 ## Foreign Keys
 
@@ -472,6 +472,7 @@ erDiagram
 | `ProductsPrimaryIndex` | yes | `product_id` |
 | `OrderItemsPrimaryIndex` | yes | `item_id` |
 | `EmployeesPrimaryIndex` | yes | `employee_id` |
+| `StatusesPrimaryIndex` | yes | `status_code` |
 
 ## Columns
 
@@ -556,7 +557,7 @@ erDiagram
 ## Dependencies
 
 - [`Pure.RelationalSchema.Abstractions` 1.2.0](https://github.com/kudima03/Pure.RelationalSchema.Abstractions/tree/1.2.0) — the interfaces every sample implements (`ISchema`, `ITable`, `IColumn`, `IColumnType`, `IIndex`, `IForeignKey`)
-- [`Pure.Primitives` 3.6.5](https://github.com/kudima03/Pure.Primitives/tree/3.6.5) — `String`, `True` and `False` used for sample names and index uniqueness
+- [`Pure.Primitives` 4.0.0](https://github.com/kudima03/Pure.Primitives/tree/4.0.0) — `String`, `True` and `False` used for sample names and index uniqueness
 
 No implementation package (`Pure.RelationalSchema` and friends) is referenced, so the samples can be consumed by any repository in the ecosystem — including the implementations themselves — without a dependency cycle.
 
