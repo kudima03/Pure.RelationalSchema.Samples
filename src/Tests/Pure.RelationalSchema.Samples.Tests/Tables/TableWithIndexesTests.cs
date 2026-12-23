@@ -37,9 +37,8 @@ public sealed record TableWithIndexesTests
     {
         ITable table = new TableWithIndexes();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new IdColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new IdColumn()))
         );
     }
 
@@ -48,9 +47,8 @@ public sealed record TableWithIndexesTests
     {
         ITable table = new TableWithIndexes();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new TenantIdColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new TenantIdColumn()))
         );
     }
 
@@ -59,9 +57,8 @@ public sealed record TableWithIndexesTests
     {
         ITable table = new TableWithIndexes();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new NameColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new NameColumn()))
         );
     }
 
@@ -70,9 +67,8 @@ public sealed record TableWithIndexesTests
     {
         ITable table = new TableWithIndexes();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new CreatedAtColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new CreatedAtColumn()))
         );
     }
 
@@ -81,12 +77,8 @@ public sealed record TableWithIndexesTests
     {
         ITable table = new TableWithIndexes();
 
-        Assert.Contains(
-            table.Indexes,
-            i =>
-                new IndexHash(i).SequenceEqual(
-                    new IndexHash(new SingleColumnUniqueIndex())
-                )
+        Assert.Contains(table.Indexes, i =>
+            new IndexHash(i).SequenceEqual(new IndexHash(new SingleColumnUniqueIndex()))
         );
     }
 
@@ -95,12 +87,10 @@ public sealed record TableWithIndexesTests
     {
         ITable table = new TableWithIndexes();
 
-        Assert.Contains(
-            table.Indexes,
-            i =>
-                new IndexHash(i).SequenceEqual(
-                    new IndexHash(new SingleColumnNonUniqueIndex())
-                )
+        Assert.Contains(table.Indexes, i =>
+            new IndexHash(i).SequenceEqual(
+                new IndexHash(new SingleColumnNonUniqueIndex())
+            )
         );
     }
 
@@ -109,9 +99,8 @@ public sealed record TableWithIndexesTests
     {
         ITable table = new TableWithIndexes();
 
-        Assert.Contains(
-            table.Indexes,
-            i => new IndexHash(i).SequenceEqual(new IndexHash(new CompositeUniqueIndex()))
+        Assert.Contains(table.Indexes, i =>
+            new IndexHash(i).SequenceEqual(new IndexHash(new CompositeUniqueIndex()))
         );
     }
 
@@ -120,12 +109,8 @@ public sealed record TableWithIndexesTests
     {
         ITable table = new TableWithIndexes();
 
-        Assert.Contains(
-            table.Indexes,
-            i =>
-                new IndexHash(i).SequenceEqual(
-                    new IndexHash(new CompositeNonUniqueIndex())
-                )
+        Assert.Contains(table.Indexes, i =>
+            new IndexHash(i).SequenceEqual(new IndexHash(new CompositeNonUniqueIndex()))
         );
     }
 }

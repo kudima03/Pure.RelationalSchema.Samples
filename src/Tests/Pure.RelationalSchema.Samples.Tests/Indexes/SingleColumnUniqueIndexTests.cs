@@ -28,9 +28,8 @@ public sealed record SingleColumnUniqueIndexTests
     {
         IIndex index = new SingleColumnUniqueIndex();
 
-        Assert.Contains(
-            index.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new IdColumn()))
+        Assert.Contains(index.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new IdColumn()))
         );
     }
 }

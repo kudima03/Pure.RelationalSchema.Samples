@@ -36,9 +36,8 @@ public sealed record StatusesTableTests
     {
         ITable table = new StatusesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new StatusCodeColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new StatusCodeColumn()))
         );
     }
 
@@ -47,9 +46,8 @@ public sealed record StatusesTableTests
     {
         ITable table = new StatusesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new StatusLabelColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new StatusLabelColumn()))
         );
     }
 
@@ -58,10 +56,8 @@ public sealed record StatusesTableTests
     {
         ITable table = new StatusesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c =>
-                new ColumnHash(c).SequenceEqual(new ColumnHash(new StatusIsFinalColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new StatusIsFinalColumn()))
         );
     }
 }

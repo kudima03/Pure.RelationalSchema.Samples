@@ -37,9 +37,8 @@ public sealed record UsersTableTests
     {
         ITable table = new UsersTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new UserIdColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new UserIdColumn()))
         );
     }
 
@@ -48,9 +47,8 @@ public sealed record UsersTableTests
     {
         ITable table = new UsersTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new UserTenantIdColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new UserTenantIdColumn()))
         );
     }
 
@@ -59,9 +57,8 @@ public sealed record UsersTableTests
     {
         ITable table = new UsersTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new UserNameColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new UserNameColumn()))
         );
     }
 
@@ -70,9 +67,8 @@ public sealed record UsersTableTests
     {
         ITable table = new UsersTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new SignupDateColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new SignupDateColumn()))
         );
     }
 
@@ -81,9 +77,8 @@ public sealed record UsersTableTests
     {
         ITable table = new UsersTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new UserActiveColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new UserActiveColumn()))
         );
     }
 
@@ -92,9 +87,8 @@ public sealed record UsersTableTests
     {
         ITable table = new UsersTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new LastLoginColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new LastLoginColumn()))
         );
     }
 
@@ -103,9 +97,8 @@ public sealed record UsersTableTests
     {
         ITable table = new UsersTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new UserAgeColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new UserAgeColumn()))
         );
     }
 
@@ -114,9 +107,8 @@ public sealed record UsersTableTests
     {
         ITable table = new UsersTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new ShiftStartColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new ShiftStartColumn()))
         );
     }
 
@@ -125,9 +117,8 @@ public sealed record UsersTableTests
     {
         ITable table = new UsersTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new UserScoreColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new UserScoreColumn()))
         );
     }
 
@@ -136,12 +127,10 @@ public sealed record UsersTableTests
     {
         ITable table = new UsersTable();
 
-        Assert.Contains(
-            table.Columns,
-            c =>
-                new ColumnHash(c).SequenceEqual(
-                    new ColumnHash(new UserPrecisionValueColumn())
-                )
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(
+                new ColumnHash(new UserPrecisionValueColumn())
+            )
         );
     }
 
@@ -150,9 +139,8 @@ public sealed record UsersTableTests
     {
         ITable table = new UsersTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new UserEdgeDateColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new UserEdgeDateColumn()))
         );
     }
 
@@ -161,12 +149,8 @@ public sealed record UsersTableTests
     {
         ITable table = new UsersTable();
 
-        Assert.Contains(
-            table.Columns,
-            c =>
-                new ColumnHash(c).SequenceEqual(
-                    new ColumnHash(new UserEdgeDateTimeColumn())
-                )
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new UserEdgeDateTimeColumn()))
         );
     }
 
@@ -175,9 +159,8 @@ public sealed record UsersTableTests
     {
         ITable table = new UsersTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new UserEdgeTimeColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new UserEdgeTimeColumn()))
         );
     }
 
@@ -186,9 +169,8 @@ public sealed record UsersTableTests
     {
         ITable table = new UsersTable();
 
-        Assert.Contains(
-            table.Indexes,
-            i => new IndexHash(i).SequenceEqual(new IndexHash(new UsersPrimaryIndex()))
+        Assert.Contains(table.Indexes, i =>
+            new IndexHash(i).SequenceEqual(new IndexHash(new UsersPrimaryIndex()))
         );
     }
 
@@ -197,9 +179,8 @@ public sealed record UsersTableTests
     {
         ITable table = new UsersTable();
 
-        Assert.Contains(
-            table.Indexes,
-            i => new IndexHash(i).SequenceEqual(new IndexHash(new UsersNameIndex()))
+        Assert.Contains(table.Indexes, i =>
+            new IndexHash(i).SequenceEqual(new IndexHash(new UsersNameIndex()))
         );
     }
 }

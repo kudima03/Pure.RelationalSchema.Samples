@@ -37,9 +37,8 @@ public sealed record EmployeesTableTests
     {
         ITable table = new EmployeesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new EmployeeIdColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new EmployeeIdColumn()))
         );
     }
 
@@ -48,9 +47,8 @@ public sealed record EmployeesTableTests
     {
         ITable table = new EmployeesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new EmployeeNameColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new EmployeeNameColumn()))
         );
     }
 
@@ -59,12 +57,8 @@ public sealed record EmployeesTableTests
     {
         ITable table = new EmployeesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c =>
-                new ColumnHash(c).SequenceEqual(
-                    new ColumnHash(new EmployeeManagerIdColumn())
-                )
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new EmployeeManagerIdColumn()))
         );
     }
 
@@ -73,12 +67,10 @@ public sealed record EmployeesTableTests
     {
         ITable table = new EmployeesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c =>
-                new ColumnHash(c).SequenceEqual(
-                    new ColumnHash(new EmployeeShiftStartColumn())
-                )
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(
+                new ColumnHash(new EmployeeShiftStartColumn())
+            )
         );
     }
 
@@ -87,12 +79,8 @@ public sealed record EmployeesTableTests
     {
         ITable table = new EmployeesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c =>
-                new ColumnHash(c).SequenceEqual(
-                    new ColumnHash(new EmployeeUserIdColumn())
-                )
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new EmployeeUserIdColumn()))
         );
     }
 
@@ -101,10 +89,8 @@ public sealed record EmployeesTableTests
     {
         ITable table = new EmployeesTable();
 
-        Assert.Contains(
-            table.Indexes,
-            i =>
-                new IndexHash(i).SequenceEqual(new IndexHash(new EmployeesPrimaryIndex()))
+        Assert.Contains(table.Indexes, i =>
+            new IndexHash(i).SequenceEqual(new IndexHash(new EmployeesPrimaryIndex()))
         );
     }
 }

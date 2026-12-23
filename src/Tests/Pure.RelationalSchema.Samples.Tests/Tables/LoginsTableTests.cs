@@ -36,9 +36,8 @@ public sealed record LoginsTableTests
     {
         ITable table = new LoginsTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new LoginIdColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new LoginIdColumn()))
         );
     }
 
@@ -47,9 +46,8 @@ public sealed record LoginsTableTests
     {
         ITable table = new LoginsTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new LoginUserIdColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new LoginUserIdColumn()))
         );
     }
 
@@ -58,9 +56,8 @@ public sealed record LoginsTableTests
     {
         ITable table = new LoginsTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new LoginAtColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new LoginAtColumn()))
         );
     }
 }

@@ -28,9 +28,8 @@ public sealed record OrdersPrimaryIndexTests
     {
         IIndex index = new OrdersPrimaryIndex();
 
-        Assert.Contains(
-            index.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new OrderIdColumn()))
+        Assert.Contains(index.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new OrderIdColumn()))
         );
     }
 }

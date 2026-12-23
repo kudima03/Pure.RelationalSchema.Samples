@@ -37,9 +37,8 @@ public sealed record AuditRelationalSchemaTests
     {
         ISchema schema = new AuditRelationalSchema();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new LoginsTable()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new LoginsTable()))
         );
     }
 
@@ -48,12 +47,10 @@ public sealed record AuditRelationalSchemaTests
     {
         ISchema schema = new AuditRelationalSchema();
 
-        Assert.Contains(
-            schema.ForeignKeys,
-            f =>
-                new ForeignKeyHash(f).SequenceEqual(
-                    new ForeignKeyHash(new LoginsToUsersForeignKey())
-                )
+        Assert.Contains(schema.ForeignKeys, f =>
+            new ForeignKeyHash(f).SequenceEqual(
+                new ForeignKeyHash(new LoginsToUsersForeignKey())
+            )
         );
     }
 }

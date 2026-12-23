@@ -36,9 +36,8 @@ public sealed record TableWithoutIndexesTests
     {
         ITable table = new TableWithoutIndexes();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new IdColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new IdColumn()))
         );
     }
 
@@ -47,9 +46,8 @@ public sealed record TableWithoutIndexesTests
     {
         ITable table = new TableWithoutIndexes();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new NameColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new NameColumn()))
         );
     }
 
@@ -58,9 +56,8 @@ public sealed record TableWithoutIndexesTests
     {
         ITable table = new TableWithoutIndexes();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new CreatedAtColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new CreatedAtColumn()))
         );
     }
 }

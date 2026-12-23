@@ -36,9 +36,8 @@ public sealed record RelationalSchemaWithoutForeignKeysTests
     {
         ISchema schema = new RelationalSchemaWithoutForeignKeys();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new EmptyTable()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new EmptyTable()))
         );
     }
 
@@ -47,9 +46,8 @@ public sealed record RelationalSchemaWithoutForeignKeysTests
     {
         ISchema schema = new RelationalSchemaWithoutForeignKeys();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new SingleColumnTable()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new SingleColumnTable()))
         );
     }
 
@@ -58,9 +56,8 @@ public sealed record RelationalSchemaWithoutForeignKeysTests
     {
         ISchema schema = new RelationalSchemaWithoutForeignKeys();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new TableWithoutIndexes()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new TableWithoutIndexes()))
         );
     }
 }

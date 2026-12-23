@@ -28,9 +28,8 @@ public sealed record DuplicateColumnsIndexTests
     {
         IIndex index = new DuplicateColumnsIndex();
 
-        Assert.Contains(
-            index.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new IdColumn()))
+        Assert.Contains(index.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new IdColumn()))
         );
     }
 }

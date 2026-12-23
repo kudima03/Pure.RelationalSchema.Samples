@@ -53,10 +53,8 @@ public sealed record OrderItemsToProductsForeignKeyTests
     {
         IForeignKey foreignKey = new OrderItemsToProductsForeignKey();
 
-        Assert.Contains(
-            foreignKey.ReferencingColumns,
-            c =>
-                new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemProductIdColumn()))
+        Assert.Contains(foreignKey.ReferencingColumns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemProductIdColumn()))
         );
     }
 
@@ -65,9 +63,8 @@ public sealed record OrderItemsToProductsForeignKeyTests
     {
         IForeignKey foreignKey = new OrderItemsToProductsForeignKey();
 
-        Assert.Contains(
-            foreignKey.ReferencedColumns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new ProductIdColumn()))
+        Assert.Contains(foreignKey.ReferencedColumns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new ProductIdColumn()))
         );
     }
 }

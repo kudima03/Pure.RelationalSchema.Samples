@@ -28,9 +28,8 @@ public sealed record UsersPrimaryIndexTests
     {
         IIndex index = new UsersPrimaryIndex();
 
-        Assert.Contains(
-            index.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new UserIdColumn()))
+        Assert.Contains(index.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new UserIdColumn()))
         );
     }
 }

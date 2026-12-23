@@ -36,9 +36,8 @@ public sealed record RelationalSchemaWithIndexesTests
     {
         ISchema schema = new RelationalSchemaWithIndexes();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new TableWithSingleIndex()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new TableWithSingleIndex()))
         );
     }
 
@@ -47,9 +46,8 @@ public sealed record RelationalSchemaWithIndexesTests
     {
         ISchema schema = new RelationalSchemaWithIndexes();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new TableWithIndexes()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new TableWithIndexes()))
         );
     }
 }

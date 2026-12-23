@@ -28,9 +28,8 @@ public sealed record CrossDomainAmbiguityIsConfinedToFullSchemaTests
             .Tables.SelectMany(t => t.Columns)
             .Select(c => c.Name.TextValue);
 
-        Assert.All(
-            MultiplyOccurringColumnNames,
-            name => Assert.True(names.Count(n => n == name) > 1)
+        Assert.All(MultiplyOccurringColumnNames, name =>
+            Assert.True(names.Count(n => n == name) > 1)
         );
     }
 
