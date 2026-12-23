@@ -49,6 +49,8 @@ This is a **sample-data NuGet library**: a catalogue of named, predefined relati
 - **CD4** — the domain relations, treated as nodes with foreign keys as undirected edges, form one connected graph.
 - **CD5** — `id`, `name`, `created_at` and `tenant_id` stay out of every domain schema; their ambiguity is confined to `FullRelationalSchema`.
 
+Besides these, every foreign key with columns, in any schema, must reference exactly the columns of a unique index on the referenced table, otherwise a database rejects it. `ForeignKeyReferencedColumnsAreUniqueTests` enforces this over an explicit list of all schemas, so add every new schema to it.
+
 **Adding a domain relation later** must preserve all five:
 
 1. Prefix every column with the relation name; no name may already exist anywhere in the domain set (CD1).

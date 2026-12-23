@@ -1,6 +1,7 @@
 using Pure.RelationalSchema.Abstractions.Table;
 using Pure.RelationalSchema.HashCodes;
 using Pure.RelationalSchema.Samples.Columns;
+using Pure.RelationalSchema.Samples.Indexes;
 using Pure.RelationalSchema.Samples.Tables;
 
 namespace Pure.RelationalSchema.Samples.Tests.Tables;
@@ -24,11 +25,11 @@ public sealed record StatusesTableTests
     }
 
     [Fact]
-    public void IndexesIsEmpty()
+    public void IndexesCountIs1()
     {
         ITable table = new StatusesTable();
 
-        Assert.Empty(table.Indexes);
+        _ = Assert.Single(table.Indexes);
     }
 
     [Fact]
@@ -58,6 +59,16 @@ public sealed record StatusesTableTests
 
         Assert.Contains(table.Columns, c =>
             new ColumnHash(c).SequenceEqual(new ColumnHash(new StatusIsFinalColumn()))
+        );
+    }
+
+    [Fact]
+    public void IndexesContainsStatusesPrimaryIndex()
+    {
+        ITable table = new StatusesTable();
+
+        Assert.Contains(table.Indexes, i =>
+            new IndexHash(i).SequenceEqual(new IndexHash(new StatusesPrimaryIndex()))
         );
     }
 }
