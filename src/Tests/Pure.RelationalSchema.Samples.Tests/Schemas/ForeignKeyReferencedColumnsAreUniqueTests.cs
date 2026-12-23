@@ -32,13 +32,10 @@ public sealed record ForeignKeyReferencedColumnsAreUniqueTests
             .SelectMany(s => s.ForeignKeys)
             .Where(f => f.ReferencedColumns.Any());
 
-        Assert.All(
-            foreignKeys,
-            f =>
-                Assert.Contains(
-                    f.ReferencedTable.Indexes,
-                    i => i.IsUnique.BoolValue && HasSameColumns(i, f.ReferencedColumns)
-                )
+        Assert.All(foreignKeys, f =>
+            Assert.Contains(f.ReferencedTable.Indexes, i =>
+                i.IsUnique.BoolValue && HasSameColumns(i, f.ReferencedColumns)
+            )
         );
     }
 

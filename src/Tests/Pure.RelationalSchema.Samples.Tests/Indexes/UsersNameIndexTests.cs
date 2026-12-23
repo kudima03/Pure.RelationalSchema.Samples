@@ -28,9 +28,8 @@ public sealed record UsersNameIndexTests
     {
         IIndex index = new UsersNameIndex();
 
-        Assert.Contains(
-            index.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new UserNameColumn()))
+        Assert.Contains(index.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new UserNameColumn()))
         );
     }
 }

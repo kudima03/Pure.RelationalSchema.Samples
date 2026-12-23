@@ -53,9 +53,8 @@ public sealed record CompositeForeignKeyTests
     {
         IForeignKey foreignKey = new CompositeForeignKey();
 
-        Assert.Contains(
-            foreignKey.ReferencingColumns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemOrderIdColumn()))
+        Assert.Contains(foreignKey.ReferencingColumns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemOrderIdColumn()))
         );
     }
 
@@ -64,9 +63,8 @@ public sealed record CompositeForeignKeyTests
     {
         IForeignKey foreignKey = new CompositeForeignKey();
 
-        Assert.Contains(
-            foreignKey.ReferencingColumns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemTenantIdColumn()))
+        Assert.Contains(foreignKey.ReferencingColumns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemTenantIdColumn()))
         );
     }
 
@@ -75,9 +73,8 @@ public sealed record CompositeForeignKeyTests
     {
         IForeignKey foreignKey = new CompositeForeignKey();
 
-        Assert.Contains(
-            foreignKey.ReferencedColumns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new OrderIdColumn()))
+        Assert.Contains(foreignKey.ReferencedColumns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new OrderIdColumn()))
         );
     }
 
@@ -86,10 +83,8 @@ public sealed record CompositeForeignKeyTests
     {
         IForeignKey foreignKey = new CompositeForeignKey();
 
-        Assert.Contains(
-            foreignKey.ReferencedColumns,
-            c =>
-                new ColumnHash(c).SequenceEqual(new ColumnHash(new OrderTenantIdColumn()))
+        Assert.Contains(foreignKey.ReferencedColumns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new OrderTenantIdColumn()))
         );
     }
 }

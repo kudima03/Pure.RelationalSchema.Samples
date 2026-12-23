@@ -37,9 +37,8 @@ public sealed record RelationalSchemaWithSelfReferencingTableTests
     {
         ISchema schema = new RelationalSchemaWithSelfReferencingTable();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new EmployeesTable()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new EmployeesTable()))
         );
     }
 
@@ -48,12 +47,10 @@ public sealed record RelationalSchemaWithSelfReferencingTableTests
     {
         ISchema schema = new RelationalSchemaWithSelfReferencingTable();
 
-        Assert.Contains(
-            schema.ForeignKeys,
-            f =>
-                new ForeignKeyHash(f).SequenceEqual(
-                    new ForeignKeyHash(new SelfReferencingForeignKey())
-                )
+        Assert.Contains(schema.ForeignKeys, f =>
+            new ForeignKeyHash(f).SequenceEqual(
+                new ForeignKeyHash(new SelfReferencingForeignKey())
+            )
         );
     }
 }

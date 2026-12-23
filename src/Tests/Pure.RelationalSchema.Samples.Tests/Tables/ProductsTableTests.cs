@@ -37,9 +37,8 @@ public sealed record ProductsTableTests
     {
         ITable table = new ProductsTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new ProductIdColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new ProductIdColumn()))
         );
     }
 
@@ -48,9 +47,8 @@ public sealed record ProductsTableTests
     {
         ITable table = new ProductsTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new ProductNameColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new ProductNameColumn()))
         );
     }
 
@@ -59,12 +57,10 @@ public sealed record ProductsTableTests
     {
         ITable table = new ProductsTable();
 
-        Assert.Contains(
-            table.Columns,
-            c =>
-                new ColumnHash(c).SequenceEqual(
-                    new ColumnHash(new ProductDescriptionColumn())
-                )
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(
+                new ColumnHash(new ProductDescriptionColumn())
+            )
         );
     }
 
@@ -73,9 +69,8 @@ public sealed record ProductsTableTests
     {
         ITable table = new ProductsTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new ProductPriceColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new ProductPriceColumn()))
         );
     }
 
@@ -84,12 +79,8 @@ public sealed record ProductsTableTests
     {
         ITable table = new ProductsTable();
 
-        Assert.Contains(
-            table.Columns,
-            c =>
-                new ColumnHash(c).SequenceEqual(
-                    new ColumnHash(new ProductInStockColumn())
-                )
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new ProductInStockColumn()))
         );
     }
 
@@ -98,9 +89,8 @@ public sealed record ProductsTableTests
     {
         ITable table = new ProductsTable();
 
-        Assert.Contains(
-            table.Indexes,
-            i => new IndexHash(i).SequenceEqual(new IndexHash(new ProductsPrimaryIndex()))
+        Assert.Contains(table.Indexes, i =>
+            new IndexHash(i).SequenceEqual(new IndexHash(new ProductsPrimaryIndex()))
         );
     }
 }

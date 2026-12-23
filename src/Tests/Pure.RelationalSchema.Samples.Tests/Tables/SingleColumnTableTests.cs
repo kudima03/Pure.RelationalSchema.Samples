@@ -36,9 +36,8 @@ public sealed record SingleColumnTableTests
     {
         ITable table = new SingleColumnTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new IdColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new IdColumn()))
         );
     }
 }

@@ -28,9 +28,8 @@ public sealed record CompositeNonUniqueIndexTests
     {
         IIndex index = new CompositeNonUniqueIndex();
 
-        Assert.Contains(
-            index.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new NameColumn()))
+        Assert.Contains(index.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new NameColumn()))
         );
     }
 
@@ -39,9 +38,8 @@ public sealed record CompositeNonUniqueIndexTests
     {
         IIndex index = new CompositeNonUniqueIndex();
 
-        Assert.Contains(
-            index.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new CreatedAtColumn()))
+        Assert.Contains(index.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new CreatedAtColumn()))
         );
     }
 }

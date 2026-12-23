@@ -36,9 +36,8 @@ public sealed record RefsRelationalSchemaTests
     {
         ISchema schema = new RefsRelationalSchema();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new StatusesTable()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new StatusesTable()))
         );
     }
 }

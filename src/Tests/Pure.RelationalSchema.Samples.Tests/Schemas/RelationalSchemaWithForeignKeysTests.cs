@@ -37,9 +37,8 @@ public sealed record RelationalSchemaWithForeignKeysTests
     {
         ISchema schema = new RelationalSchemaWithForeignKeys();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new UsersTable()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new UsersTable()))
         );
     }
 
@@ -48,9 +47,8 @@ public sealed record RelationalSchemaWithForeignKeysTests
     {
         ISchema schema = new RelationalSchemaWithForeignKeys();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new OrdersTable()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new OrdersTable()))
         );
     }
 
@@ -59,9 +57,8 @@ public sealed record RelationalSchemaWithForeignKeysTests
     {
         ISchema schema = new RelationalSchemaWithForeignKeys();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new ProductsTable()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new ProductsTable()))
         );
     }
 
@@ -70,9 +67,8 @@ public sealed record RelationalSchemaWithForeignKeysTests
     {
         ISchema schema = new RelationalSchemaWithForeignKeys();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new OrderItemsTable()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new OrderItemsTable()))
         );
     }
 
@@ -81,9 +77,8 @@ public sealed record RelationalSchemaWithForeignKeysTests
     {
         ISchema schema = new RelationalSchemaWithForeignKeys();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new EmployeesTable()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new EmployeesTable()))
         );
     }
 
@@ -92,12 +87,10 @@ public sealed record RelationalSchemaWithForeignKeysTests
     {
         ISchema schema = new RelationalSchemaWithForeignKeys();
 
-        Assert.Contains(
-            schema.ForeignKeys,
-            f =>
-                new ForeignKeyHash(f).SequenceEqual(
-                    new ForeignKeyHash(new SingleColumnForeignKey())
-                )
+        Assert.Contains(schema.ForeignKeys, f =>
+            new ForeignKeyHash(f).SequenceEqual(
+                new ForeignKeyHash(new SingleColumnForeignKey())
+            )
         );
     }
 
@@ -106,12 +99,10 @@ public sealed record RelationalSchemaWithForeignKeysTests
     {
         ISchema schema = new RelationalSchemaWithForeignKeys();
 
-        Assert.Contains(
-            schema.ForeignKeys,
-            f =>
-                new ForeignKeyHash(f).SequenceEqual(
-                    new ForeignKeyHash(new CompositeForeignKey())
-                )
+        Assert.Contains(schema.ForeignKeys, f =>
+            new ForeignKeyHash(f).SequenceEqual(
+                new ForeignKeyHash(new CompositeForeignKey())
+            )
         );
     }
 
@@ -120,12 +111,10 @@ public sealed record RelationalSchemaWithForeignKeysTests
     {
         ISchema schema = new RelationalSchemaWithForeignKeys();
 
-        Assert.Contains(
-            schema.ForeignKeys,
-            f =>
-                new ForeignKeyHash(f).SequenceEqual(
-                    new ForeignKeyHash(new OrderItemsToProductsForeignKey())
-                )
+        Assert.Contains(schema.ForeignKeys, f =>
+            new ForeignKeyHash(f).SequenceEqual(
+                new ForeignKeyHash(new OrderItemsToProductsForeignKey())
+            )
         );
     }
 
@@ -134,12 +123,10 @@ public sealed record RelationalSchemaWithForeignKeysTests
     {
         ISchema schema = new RelationalSchemaWithForeignKeys();
 
-        Assert.Contains(
-            schema.ForeignKeys,
-            f =>
-                new ForeignKeyHash(f).SequenceEqual(
-                    new ForeignKeyHash(new SelfReferencingForeignKey())
-                )
+        Assert.Contains(schema.ForeignKeys, f =>
+            new ForeignKeyHash(f).SequenceEqual(
+                new ForeignKeyHash(new SelfReferencingForeignKey())
+            )
         );
     }
 
@@ -148,12 +135,10 @@ public sealed record RelationalSchemaWithForeignKeysTests
     {
         ISchema schema = new RelationalSchemaWithForeignKeys();
 
-        Assert.Contains(
-            schema.ForeignKeys,
-            f =>
-                new ForeignKeyHash(f).SequenceEqual(
-                    new ForeignKeyHash(new EmployeesToUsersForeignKey())
-                )
+        Assert.Contains(schema.ForeignKeys, f =>
+            new ForeignKeyHash(f).SequenceEqual(
+                new ForeignKeyHash(new EmployeesToUsersForeignKey())
+            )
         );
     }
 
@@ -162,12 +147,10 @@ public sealed record RelationalSchemaWithForeignKeysTests
     {
         ISchema schema = new RelationalSchemaWithForeignKeys();
 
-        Assert.Contains(
-            schema.ForeignKeys,
-            f =>
-                new ForeignKeyHash(f).SequenceEqual(
-                    new ForeignKeyHash(new OrdersToStatusesForeignKey())
-                )
+        Assert.Contains(schema.ForeignKeys, f =>
+            new ForeignKeyHash(f).SequenceEqual(
+                new ForeignKeyHash(new OrdersToStatusesForeignKey())
+            )
         );
     }
 }

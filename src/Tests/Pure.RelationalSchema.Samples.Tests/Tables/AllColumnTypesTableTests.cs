@@ -36,9 +36,8 @@ public sealed record AllColumnTypesTableTests
     {
         ITable table = new AllColumnTypesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new IdColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new IdColumn()))
         );
     }
 
@@ -47,9 +46,8 @@ public sealed record AllColumnTypesTableTests
     {
         ITable table = new AllColumnTypesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new NameColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new NameColumn()))
         );
     }
 
@@ -58,9 +56,8 @@ public sealed record AllColumnTypesTableTests
     {
         ITable table = new AllColumnTypesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new AgeColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new AgeColumn()))
         );
     }
 
@@ -69,9 +66,8 @@ public sealed record AllColumnTypesTableTests
     {
         ITable table = new AllColumnTypesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new QuantityColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new QuantityColumn()))
         );
     }
 
@@ -80,9 +76,8 @@ public sealed record AllColumnTypesTableTests
     {
         ITable table = new AllColumnTypesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new PriceColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new PriceColumn()))
         );
     }
 
@@ -91,9 +86,8 @@ public sealed record AllColumnTypesTableTests
     {
         ITable table = new AllColumnTypesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new IsActiveColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new IsActiveColumn()))
         );
     }
 
@@ -102,9 +96,8 @@ public sealed record AllColumnTypesTableTests
     {
         ITable table = new AllColumnTypesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new BirthDateColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new BirthDateColumn()))
         );
     }
 
@@ -113,9 +106,8 @@ public sealed record AllColumnTypesTableTests
     {
         ITable table = new AllColumnTypesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new StartTimeColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new StartTimeColumn()))
         );
     }
 
@@ -124,9 +116,8 @@ public sealed record AllColumnTypesTableTests
     {
         ITable table = new AllColumnTypesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new CreatedAtColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new CreatedAtColumn()))
         );
     }
 
@@ -135,9 +126,8 @@ public sealed record AllColumnTypesTableTests
     {
         ITable table = new AllColumnTypesTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new EmptyNameColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new EmptyNameColumn()))
         );
     }
 }

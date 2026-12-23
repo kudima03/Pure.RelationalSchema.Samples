@@ -37,9 +37,8 @@ public sealed record OrderItemsTableTests
     {
         ITable table = new OrderItemsTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemIdColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemIdColumn()))
         );
     }
 
@@ -48,9 +47,8 @@ public sealed record OrderItemsTableTests
     {
         ITable table = new OrderItemsTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemTenantIdColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemTenantIdColumn()))
         );
     }
 
@@ -59,9 +57,8 @@ public sealed record OrderItemsTableTests
     {
         ITable table = new OrderItemsTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemOrderIdColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemOrderIdColumn()))
         );
     }
 
@@ -70,10 +67,8 @@ public sealed record OrderItemsTableTests
     {
         ITable table = new OrderItemsTable();
 
-        Assert.Contains(
-            table.Columns,
-            c =>
-                new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemProductIdColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemProductIdColumn()))
         );
     }
 
@@ -82,9 +77,8 @@ public sealed record OrderItemsTableTests
     {
         ITable table = new OrderItemsTable();
 
-        Assert.Contains(
-            table.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemQtyColumn()))
+        Assert.Contains(table.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new ItemQtyColumn()))
         );
     }
 
@@ -93,12 +87,8 @@ public sealed record OrderItemsTableTests
     {
         ITable table = new OrderItemsTable();
 
-        Assert.Contains(
-            table.Indexes,
-            i =>
-                new IndexHash(i).SequenceEqual(
-                    new IndexHash(new OrderItemsPrimaryIndex())
-                )
+        Assert.Contains(table.Indexes, i =>
+            new IndexHash(i).SequenceEqual(new IndexHash(new OrderItemsPrimaryIndex()))
         );
     }
 }

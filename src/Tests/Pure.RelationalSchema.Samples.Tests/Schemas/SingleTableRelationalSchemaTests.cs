@@ -36,9 +36,8 @@ public sealed record SingleTableRelationalSchemaTests
     {
         ISchema schema = new SingleTableRelationalSchema();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new SingleColumnTable()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new SingleColumnTable()))
         );
     }
 }

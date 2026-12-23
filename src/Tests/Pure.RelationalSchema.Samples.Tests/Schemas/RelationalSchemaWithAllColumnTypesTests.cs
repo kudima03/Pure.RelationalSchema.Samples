@@ -36,9 +36,8 @@ public sealed record RelationalSchemaWithAllColumnTypesTests
     {
         ISchema schema = new RelationalSchemaWithAllColumnTypes();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new AllColumnTypesTable()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new AllColumnTypesTable()))
         );
     }
 }

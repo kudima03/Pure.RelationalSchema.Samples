@@ -36,13 +36,10 @@ public sealed record CrossDomainColumnTypesAreReadableTests
     {
         IEnumerable<IColumn> columns = DomainRelations.SelectMany(t => t.Columns);
 
-        Assert.All(
-            columns,
-            c =>
-                Assert.Contains(
-                    ReadableTypes,
-                    t => new ColumnTypeHash(t).SequenceEqual(new ColumnTypeHash(c.Type))
-                )
+        Assert.All(columns, c =>
+            Assert.Contains(ReadableTypes, t =>
+                new ColumnTypeHash(t).SequenceEqual(new ColumnTypeHash(c.Type))
+            )
         );
     }
 }

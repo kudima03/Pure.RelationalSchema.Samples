@@ -37,9 +37,8 @@ public sealed record RelationalSchemaWithCompositeForeignKeyTests
     {
         ISchema schema = new RelationalSchemaWithCompositeForeignKey();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new OrdersTable()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new OrdersTable()))
         );
     }
 
@@ -48,9 +47,8 @@ public sealed record RelationalSchemaWithCompositeForeignKeyTests
     {
         ISchema schema = new RelationalSchemaWithCompositeForeignKey();
 
-        Assert.Contains(
-            schema.Tables,
-            t => new TableHash(t).SequenceEqual(new TableHash(new OrderItemsTable()))
+        Assert.Contains(schema.Tables, t =>
+            new TableHash(t).SequenceEqual(new TableHash(new OrderItemsTable()))
         );
     }
 
@@ -59,12 +57,10 @@ public sealed record RelationalSchemaWithCompositeForeignKeyTests
     {
         ISchema schema = new RelationalSchemaWithCompositeForeignKey();
 
-        Assert.Contains(
-            schema.ForeignKeys,
-            f =>
-                new ForeignKeyHash(f).SequenceEqual(
-                    new ForeignKeyHash(new CompositeForeignKey())
-                )
+        Assert.Contains(schema.ForeignKeys, f =>
+            new ForeignKeyHash(f).SequenceEqual(
+                new ForeignKeyHash(new CompositeForeignKey())
+            )
         );
     }
 }

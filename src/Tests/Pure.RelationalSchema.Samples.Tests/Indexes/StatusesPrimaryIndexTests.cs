@@ -28,9 +28,8 @@ public sealed record StatusesPrimaryIndexTests
     {
         IIndex index = new StatusesPrimaryIndex();
 
-        Assert.Contains(
-            index.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new StatusCodeColumn()))
+        Assert.Contains(index.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new StatusCodeColumn()))
         );
     }
 }

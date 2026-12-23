@@ -28,10 +28,8 @@ public sealed record OrdersTenantUniqueIndexTests
     {
         IIndex index = new OrdersTenantUniqueIndex();
 
-        Assert.Contains(
-            index.Columns,
-            c =>
-                new ColumnHash(c).SequenceEqual(new ColumnHash(new OrderTenantIdColumn()))
+        Assert.Contains(index.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new OrderTenantIdColumn()))
         );
     }
 
@@ -40,9 +38,8 @@ public sealed record OrdersTenantUniqueIndexTests
     {
         IIndex index = new OrdersTenantUniqueIndex();
 
-        Assert.Contains(
-            index.Columns,
-            c => new ColumnHash(c).SequenceEqual(new ColumnHash(new OrderIdColumn()))
+        Assert.Contains(index.Columns, c =>
+            new ColumnHash(c).SequenceEqual(new ColumnHash(new OrderIdColumn()))
         );
     }
 }
